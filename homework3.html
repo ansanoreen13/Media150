@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homework 2 - Image Grid</title>
+    <style>
+        body {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 30px 20px;
+            color: #2c3e50;
+            background-color: #f4f6f8;
+        }
+
+        .container {
+            max-width: 2500px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        header {
+            font-size: 2em;
+            font-weight: bold;
+            border-bottom: 2px solid #2c3e50;
+            padding-bottom: 12px;
+            margin-bottom: 25px;
+        }
+
+        .author-name {
+            font-size: 0.65em;
+            font-weight: normal;
+            color: #555;
+            display: block;
+            margin-top: 5px;
+        }
+
+        /* CSS Grid for 3 Images */
+        .image-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr); /* 3 equal columns */
+            gap: 20px;                             /* Space between images */
+            margin-top: 20px;
+        }
+
+        /* Lined Box Outline for Grid Images */
+        .image-grid img {
+            width: 100%;                           /* Makes images fill grid cells */
+            height: 450px;                         /* Fixed height for uniform boxes */
+            object-fit: cover;                     /* Prevents distortion */
+            border: 2px solid #2c3e50;             /* Solid lined outline */
+            padding: 8px;                          /* Box framing space */
+            background-color: #ffffff;             /* Inner frame color */
+            box-shadow: 4px 4px 12px rgba(0, 0, 0, 0.15); /* Frame shadow */
+            border-radius: 4px;
+            box-sizing: border-box;                /* Keeps padding inside total width */
+        }
+
+        /* Responsive Layout for Mobile/Tablet Screens */
+        @media (max-width: 768px) {
+            .image-grid {
+                grid-template-columns: 1fr;        /* Stacks vertically on smaller screens */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            Homework3: Social Campaign – Photomontage
+
+            <span class="author-name">Ansa Noreen</span>
+        </header>
+
+        <!-- 3-Image Grid with Outlines -->
+        <div class="image-grid">
+            <img src="AnsaAssignment4 copy.jpg" alt="Image 1 - Original">
+            
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homework 7: Animated GIFs</title>
+    <style>
+        body {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 30px 20px;
+            color: #2c3e50;
+            background-color: #f4f6f8;
+        }
+
+        .container {
+            max-width: 1000px;           /* Adjusted to a standard readable width */
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        header {
+            font-size: 2em;
+            font-weight: bold;
+            border-bottom: 2px solid #2c3e50;
+            padding-bottom: 12px;
+            margin-bottom: 25px;
+        }
+
+        .author-name {
+            font-size: 0.65em;
+            font-weight: normal;
+            color: #555;
+            display: block;
+            margin-top: 5px;
+        }
+
+        /* Container for Centering the GIF */
+        .image-container {
+            display: flex;
+            justify-content: center;    /* Centers the GIF horizontally */
+            margin-top: 20px;
+        }
+
+        /* Styling & Outlines for Animated GIF */
+        .image-container img {
+            max-width: 100%;            /* Allows GIF to scale down on smaller screens */
+            width: auto;                /* Uses original width of the GIF */
+            height: auto;               /* IMPORTANT: Keeps full height so frames aren't cropped */
+            max-height: 600px;          /* Prevents huge GIFs from overflowing the screen */
+            border: 2px solid #2c3e50;  /* Lined box outline */
+            padding: 8px;               /* Inner frame spacing */
+            background-color: #ffffff;
+            box-shadow: 4px 4px 12px rgba(0, 0, 0, 0.15); /* Frame shadow */
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            Homework 6: Illustrated Environment
+            <span class="author-name">Ansa Noreen</span>
+        </header>
+
+        <!-- GIF Display Container -->
+        <div class="image-container">
+            <img src="Ansa_Trace Living Room.jpg" alt="Illustrated Environment">
+        </div>
+    </div>
+
+</body>
+</html>
